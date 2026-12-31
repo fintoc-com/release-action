@@ -3,7 +3,7 @@
 help:
 	@printf '%s\n' \
 	  'make help                               Show local commands' \
-	  'make setup [MODE=deps]                  Check prerequisites for local tests' \
+	  'make setup                              Check prerequisites for local tests' \
 	  'make test                               Run the push tests against a temporary Git repository' \
 	  'make test-file FILE=tests/push.test.sh  Run the selected test script' \
 	  'make teardown                           Nothing to clean up after setup' \

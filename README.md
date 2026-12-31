@@ -127,7 +127,7 @@ Consumers then pass `version-format: <format>` to `prepare`.
 
 ## Testing
 
-Run `make` for offline help. Both `make setup` and `make setup MODE=deps` check for Bash, Git and base64. No login, services or package installation are required.
+Run `make` for offline help and `make setup` to check for Bash, Git and base64. No login, services or package installation are required.
 
 `make test` and `make test-file FILE=tests/push.test.sh` run the existing `tests/push.test.sh` directly. It exercises `shared/push.sh` against a temporary bare repository and removes it on exit. Nothing is published, and `make teardown` has no resources to remove.
 
